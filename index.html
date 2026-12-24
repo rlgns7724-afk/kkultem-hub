@@ -195,6 +195,14 @@ img{max-width:100%;display:block}
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important;scroll-behavior:auto !important}
 }
+
+/* 미니 배너 (연말정산 계산기·디지털 템플릿) */
+.mini-banner{margin:0 0 16px;padding:14px 16px;border:1px solid #bfe0dc;border-radius:14px;background:linear-gradient(135deg,#f2fbf9 0%,#ffffff 70%);display:flex;flex-direction:column;gap:6px}
+.mini-banner .mb-title{margin:0;font-size:14px;font-weight:800;color:#0a4a46;letter-spacing:-.01em}
+.mini-banner .mb-desc{margin:0;font-size:12.5px;color:#5d6f78;line-height:1.5}
+.mini-banner .mb-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.mini-banner .mb-link{display:inline-block;padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:800;text-decoration:none;border:1px solid #bfe0dc;background:#fff;color:#0a4a46}
+.mini-banner .mb-link.primary{background:#0f6b66;border-color:#0f6b66;color:#fff}
 </style>
 </head>
 <body>
@@ -238,6 +246,17 @@ img{max-width:100%;display:block}
           <label class="sr-only" for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">상품명 검색</label>
           <input id="q" type="search" placeholder="상품명 검색 (예: 키친타올, 가습기, 핫팩)" autocomplete="off" enterkeyhint="search">
         </div>
+      </div>
+    </section>
+
+    <section class="mini-banner" aria-label="연말정산 무료 계산기와 에이넥스 스토어 안내">
+      <p class="mb-title">12월 31일 전, 내 연말정산 환급액 미리 확인해 보세요</p>
+      <p class="mb-desc">무료 미니 계산기로 예상 환급액을 1분 안에 계산하고, 정밀 엑셀 템플릿(연말정산·가계부·셀러 정산)은 에이넥스 스토어에서 받아볼 수 있어요.</p>
+      <div class="mb-links">
+        <a class="mb-link primary" href="https://rlgns7724-afk.github.io/ainex-media/yearend-tax-calc/" target="_blank" rel="noopener">무료 연말정산 계산기 →</a>
+        <a class="mb-link" href="https://smartstore.naver.com/ainex-store/products/13967502901" target="_blank" rel="noopener">연말정산 엑셀 9,000원</a>
+        <a class="mb-link" href="https://smartstore.naver.com/ainex-store/products/13967502900" target="_blank" rel="noopener">가계부 엑셀 9,900원</a>
+        <a class="mb-link" href="https://smartstore.naver.com/ainex-store/products/13967502902" target="_blank" rel="noopener">셀러 정산 엑셀 12,000원</a>
       </div>
     </section>
 
