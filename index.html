@@ -1835,7 +1835,11 @@ img{max-width:100%;display:block}
       var okTerm = !term || hay.indexOf(term) !== -1;
       var show = okGroup && okRocket && okTerm;
       card.hidden = !show;
-      if (show) shown += 1;
+      if (show) {
+        var ph = card.querySelector('.thumb.no-img');
+        if (ph) ph.classList.remove('no-img');
+        shown += 1;
+      }
     }
     grid.hidden = shown === 0;
     empty.hidden = shown !== 0;
@@ -1888,7 +1892,7 @@ img{max-width:100%;display:block}
 
   // 스크립트 실행 전에 이미 실패한 이미지 보정
   Array.prototype.slice.call(document.querySelectorAll('.thumb img')).forEach(function (img) {
-    if (img.complete && img.naturalWidth === 0) img.parentNode.classList.add('no-img');
+    if (img.complete && img.naturalWidth === 0 && img.currentSrc) img.parentNode.classList.add('no-img');
   });
 })();
 </script>
